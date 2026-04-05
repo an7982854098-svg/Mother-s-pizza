@@ -964,6 +964,10 @@ footer{background:#060403;border-top:1px solid var(--border);padding:80px 6vw 36
     <p class="s-desc rv d2" style="margin-bottom:60px">Order for delivery, dine-in, or takeaway. Ready in 25–35 minutes.</p>
     <div class="order-grid">
       <div class="order-form-box rv d2">
+        <form
+  action="https://formspree.io/f/xqeggwdr"
+  method="POST"
+>
         <h3>🍕 Place Your Order</h3>
         <div class="form-row">
           <div class="fg"><label>First Name</label><input type="text" id="fname" placeholder="Maria"/></div>
@@ -1005,6 +1009,7 @@ footer{background:#060403;border-top:1px solid var(--border);padding:80px 6vw 36
         </div>
         <div class="fg"><label>Special Instructions</label><textarea placeholder="Extra cheese? No onions? Let us know..."></textarea></div>
         <button class="submit-btn" onclick="placeOrder()">🍕 Place Order Now</button>
+        </form>
       </div>
       <div class="rv d3">
         <h3 style="font-family:var(--font-d);font-size:2rem;color:var(--warm);margin-bottom:28px">We're <em style="font-style:italic;color:var(--gold2)">Here</em> for You</h3>
